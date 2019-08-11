@@ -1,11 +1,11 @@
-Design 2 new dynamic memory managers and compare their performance with 3 previous versions. 
+Design two new dynamic memory managers and compare their performance with three previous versions. 
 
-Three previous versions are:
+#### Three previous versions are:
 1. a simple allocator that never frees its storage.
 2. call the underlying malloc(), realloc(), and free() funcitons and do not use surrogate function(allocate large space pool first).
 3. based on K&R but adapted to use surrogate function for its space
 
-Two new versions are:
+#### Two new versions are:
 1. implicit free list dynamic memory manager
 2. explicit free list dynamic memory manager
 
@@ -20,7 +20,7 @@ The order of free nodes on the free list is also considered. This project tries 
 
 Test files are added to test performance of different dynamic memory manager. The test program takes one or more data (".rep") files that it uses to exercise the memory allocation functions. The program shows a sumary report at the result. 
 
-The performance is as follows:
+#### The performance is as follows:
 
 mm_simple_heap.c 
 index  leaks errors     ops      secs    Kops  file
