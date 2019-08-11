@@ -80,11 +80,23 @@ The implicit version is without an actual free list. It looks for free space by 
 /* back where we started and nothing found - we need to allocate */
 }
 ```
+
 The explicit version uses the space in the block payload area to store pointers to the next and previous node in the free list. 
+
+
+```c
+//use the space in the block payload area to store pointers to the next
+typedef struct free_pointer {
+	struct free_pointer* next;
+	struct free_pointer* prev;
+} FreePointer;
+
+```
 
 The order of free nodes on the free list is also considered. This project tries both of "first fit" strategy and "best fit" strategy and benchmarks the difference in performance.
 
 Test files are added to test performance of different dynamic memory manager. The test program takes one or more data (".rep") files that it uses to exercise the memory allocation functions. The program shows a sumary report at the result. 
+
 
 #### The performance is as follows:
 
