@@ -1,17 +1,17 @@
 #### Implement HTTP server methods
 Implement five basic methods that an HTTP server can perform: GET, HEAD, DELETE, PUT, POST<br/>
 
-Use CURL to issue a DELETE request:
-curl -X "DELETE" http://localhost:1500/myfile.html
-Implement it in the C function do_delete(File *stream, cconst char *uri, Properties *requestProperties, and Properties *responseHeaders) that is called by process_request().
+Use CURL to issue a DELETE request:<br/>
+curl -X "DELETE" http://localhost:1500/myfile.html<br/>
+Implement it in the C function do_delete(File *stream, cconst char *uri, Properties *requestProperties, and Properties *responseHeaders) that is called by process_request().<br/>
 
-Use CURL to issue a PUT request:
-curl http://localhost:1500/serverfile.html --upload-file localfile.html
-Implement it in the C method do_put(FILE *stream, const char* uri, Properties *requestHeaders, Properties *responseHeaders) that is called by process_request().
+Use CURL to issue a PUT request:<br/>
+curl http://localhost:1500/serverfile.html --upload-file localfile.html<br/>
+Implement it in the C method do_put(FILE *stream, const char* uri, Properties *requestHeaders, Properties *responseHeaders) that is called by process_request().<br/>
 
-Use CURL to issue a POST request:
-curl -d 'name=admin&shoesize=12' http://localhost:1500/formfile.html
-Implement it in the C method do_post(FILE *stream, const char* uri, Properties *requestHeaders, Properties *responseHeaders) that is called by process_request().
+Use CURL to issue a POST request:<br/>
+curl -d 'name=admin&shoesize=12' http://localhost:1500/formfile.html<br/>
+Implement it in the C method do_post(FILE *stream, const char* uri, Properties *requestHeaders, Properties *responseHeaders) that is called by process_request().<br/>
 
 #### Listing directories
 do_get() determines whether the specified file is a directory. List the contents of a directory as a formatted HTML page. This method is an extension of GET and the server returns a 200 "OK" response. The content is sent as the body of the response, after the empty line that ends the request parameters. 
