@@ -4,6 +4,6 @@ Fsx600 file system uses Fuse (File system in User space) to implement a file sys
 
 
 #### Test
-The 'mkfs-x6' program is used to generate an empty disk image of a specified size (e.g. ./mkfs-x -size 50M big.img).
-The 'mktest' program creates a 1MB disk image that contains several files and directories (e.g. ./mktest test.img).
-read-image.c is used to read and check file system images
+The 'mkfs-x6' program is used to generate an empty disk image of a specified size (e.g. ./mkfs-x -size 50M big.img).<br/>
+The 'mktest' program creates a 1MB disk image that contains several files and directories (e.g. ./mktest test.img).<br/>
+read-image.c is used to read and check file system images<br/>
