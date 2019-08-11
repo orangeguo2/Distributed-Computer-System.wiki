@@ -112,7 +112,7 @@ index  leaks errors     ops      secs    Kops  file<br/>
     
 mm_kr_heap.c 
 index  leaks errors     ops      secs    Kops  file
-1      0      0      12  0.000045     266  ../short1-bal.rep
+1      0      0          12  0.000045     266  ../short1-bal.rep
 
 
 mm_dlink_implicit_firstCase_heap.c
