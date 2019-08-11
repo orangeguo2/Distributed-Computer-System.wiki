@@ -100,30 +100,30 @@ Test files are added to test performance of different dynamic memory manager. Th
 
 #### The performance is as follows:
 
-mm_simple_heap.c
-index  leaks errors     ops      secs    Kops  file
+mm_simple_heap.c<br/>
+index  leaks errors     ops      secs    Kops  file<br/>
     1      0      0      12  0.000043     279  ../short1-bal.rep
 
 
-mm_malloc_heap.c 
-index  leaks errors     ops      secs    Kops  file
+mm_malloc_heap.c<br/> 
+index  leaks errors     ops      secs    Kops  file<br/>
     1      0      0      12  0.000042     285  ../short1-bal.rep
     
     
-mm_kr_heap.c 
-index  leaks errors     ops      secs    Kops  file
+mm_kr_heap.c<br/> 
+index  leaks errors     ops      secs    Kops  file<br/>
 1      0      0      12  0.000045     266  ../short1-bal.rep
 
 
-mm_dlink_implicit_firstCase_heap.c
-index  leaks errors     ops      secs    Kops  file
+mm_dlink_implicit_firstCase_heap.c<br/>
+index  leaks errors     ops      secs    Kops  file<br/>
     1      0      0      12  0.000043     279  ../short1-bal.rep
     
  
-mm_dlink_explicit_firstCase_heap.c 
-index  leaks errors     ops      secs    Kops  file
+mm_dlink_explicit_firstCase_heap.c<br/> 
+index  leaks errors     ops      secs    Kops  file<br/>
     1      0      0      12  0.000042     285  ../short1-bal.rep
 
-mm_dlink_explicit_bestCase_heap.c 
-index  leaks errors     ops      secs    Kops  file
+mm_dlink_explicit_bestCase_heap.c<br/> 
+index  leaks errors     ops      secs    Kops  file<br/>
     1      0      0      12  0.000048     249  ../short1-bal.rep
