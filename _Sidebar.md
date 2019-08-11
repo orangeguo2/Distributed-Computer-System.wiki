@@ -1,8 +1,5 @@
-* [Binary Operation & ALU](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
+* [Binary Operation & ALU](https://github.com/orangeguo2/Distributed-Computer-System/wiki/Binary-Operation-&-ALU)
+* [Dynamic Memory Manager](https://github.com/orangeguo2/Distributed-Computer-System/wiki/Dynamic-Memory-Manager)
+* [Shell Command Line & Bash Script](https://github.com/orangeguo2/Distributed-Computer-System/wiki/Shell-Commends-&-Bash-Scripting)
+* [Virtual File System](https://github.com/orangeguo2/Distributed-Computer-System/wiki/Virtual-File-System)
+* [Http Server](https://github.com/orangeguo2/Distributed-Computer-System/wiki/HTTP-Server)
