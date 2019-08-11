@@ -2,6 +2,7 @@ Explore how the arithmetic and logical operations on bits of a word are actually
 
 Implement a 32-bit word as an array of 4 unsigned bytes, and access individual bits. The memory is configured for big-endian order.
 
+
 ```c
 /** Get lowest bit value */
 #define toBit(v) ((v)&1)
@@ -22,11 +23,13 @@ bit getBitOfWord(const word op, unsigned bitofword) {
 }
 ```
 
+
 This part includes arithmetic operations (add, sub, mul, div, negative) logical operations (and, or, xor, not, mask), shift operations (logical, circular, arithmetic), and conditional tests (eq, ge, lt). They operate on the bits of their word parameters, and return a result word. The ALU operations use 2's complement arithmetic.
 
 Here are two examples of ALU operations. 
 1. Arithmetic shift word by count. Same as multiplying or dividing by power of 2. Fills in with 0 from the right, and the sign bit from the left.
 2. Product of two word operands.
+
 
 ```c
 
@@ -65,7 +68,8 @@ void ashWord(word result, const word op, int count) {
 	// set top bit of word
 	setBitOfWord(result, wordtopbit, sign);
 }
-
+```
+```c
 void mulWord(word result, const word op1, const word op2) {
 
 	word local1, local2;
