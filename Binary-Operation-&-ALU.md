@@ -4,7 +4,16 @@ Implement a word as an array of unsigned bytes, and provide functions for access
 
 
 
-![1565505861084](https://user-images.githubusercontent.com/36240651/62830784-588d8100-bbc9-11e9-8b49-a1492b9f7af8.jpg)
+'''c 
+bit getBitOfWord(const word op, unsigned bitofword) {
+	unsigned byteno = bitofword >> 3;  // divide by 8
+	if (wordendian == bigendian) {
+		byteno = (wordbytes-1) - byteno;
+	}
+	unsigned bitofbyte = bitofword & 0x7;  // mod 8
+	return (op[byteno] >> bitofbyte) & 1; // extract bit
+}
+'''
 The definitions are for a 32-bit word with 4 bytes, but the values could be adjusted to support any number of bytes per word.
 
 The memory is configured for big-endian order. 
