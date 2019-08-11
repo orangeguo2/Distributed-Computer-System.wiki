@@ -1,5 +1,5 @@
+* [Dynamic Memory Manager](https://github.com/orangeguo2/Distributed-Computer-System/wiki/Dynamic-Memory-Manager)
 * [Binary Operation & ALU](https://github.com/orangeguo2/Distributed-Computer-System/wiki/Binary-Operation-&-ALU)
 * [Shell Command Line & Bash Script](https://github.com/orangeguo2/Distributed-Computer-System/wiki/Shell-Commends-&-Bash-Scripting)
-* [Dynamic Memory Manager](https://github.com/orangeguo2/Distributed-Computer-System/wiki/Dynamic-Memory-Manager)
 * [Virtual File System](https://github.com/orangeguo2/Distributed-Computer-System/wiki/Virtual-File-System)
 * [Http Server](https://github.com/orangeguo2/Distributed-Computer-System/wiki/HTTP-Server)
