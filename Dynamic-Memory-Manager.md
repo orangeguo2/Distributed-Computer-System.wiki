@@ -1,4 +1,4 @@
-Design two new dynamic memory managers and compare their performance with three previous versions. 
+### Design two new dynamic memory managers and compare their performance with three previous versions. 
 
 #### Three previous versions are:
 1. a simple allocator that never frees its storage.
